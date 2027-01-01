@@ -42,7 +42,7 @@
     "export-desktop": "node --disable-warning=ExperimentalWarning scripts/export-desktop.mjs",
     "lint": "expo lint",
     "predeploy": "node scripts/build-web.mjs",
-    "deploy": "gh-pages --nojekyll -d dist"
+    "deploy": "gh-pages --nojekyll --dotfiles -d dist"
   },
   "private": true,
   "devDependencies": {
